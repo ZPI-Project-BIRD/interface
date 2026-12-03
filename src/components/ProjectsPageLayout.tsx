@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { Link, NavLink, useParams, useSearchParams } from "react-router";
-import logo from "../assets/logo.png";
+import logo from "../assets/logo.svg";
 import { useAuthStore } from "../stores/authStore";
 import { Alert, Button, Drawer, Modal } from "antd";
 import { LogoutOutlined, MenuOutlined } from "@ant-design/icons";
@@ -49,7 +49,7 @@ function CrudPageLayout({ children, headerAction, fullBleed = false }: CrudPageL
       <header className="border-b border-app-border bg-surface text-ink">
         <div className="mx-auto flex min-h-20 max-w-360 items-center justify-between gap-3 px-4 py-3 sm:px-7">
           <Link to="/projects" className="flex min-w-0 items-center gap-3 !text-ink no-underline">
-            <img src={logo} alt="BIRD" className="brand-logo size-10 shrink-0 object-contain" />
+            <img src={logo} alt="BIRD" className="brand-logo size-15 shrink-0 object-contain" />
             <div className="min-w-0">
               <div className="text-base font-semibold tracking-wide">BIRD</div>
               <div className="hidden truncate text-xs text-muted 2xl:block">

@@ -2,7 +2,7 @@ import { Alert, message, Flex, Typography } from "antd";
 import LoginForm from "../components/LoginForm";
 import type { LoginCredentials } from "../api";
 import { useAuthStore } from "../stores/authStore";
-import logo from "../assets/logo.png";
+import logo from "../assets/logo.svg";
 import { ThemeToggle } from "../components/ThemeToggle";
 
 function LoginPage() {
@@ -28,7 +28,7 @@ function LoginPage() {
         <Alert type="warning" showIcon title="Your session has expired. Please log in again." />
       )}
       <div className="max-w-md flex flex-row items-center justify-center space-x-3 mb-8">
-        <img src={logo} alt="Logo of BIRD" className="brand-logo size-16 shrink-0" />
+        <img src={logo} alt="Logo of BIRD" className="brand-logo size-20 shrink-0" />
         <Typography.Title level={3} className="mb-0!">
           Building Irregularity Recognition and Detection
         </Typography.Title>
